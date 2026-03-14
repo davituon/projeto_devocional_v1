@@ -1,0 +1,760 @@
+2026-03-08 16:43:08,736 - __main__ - INFO - ==================================================
+2026-03-08 16:43:08,736 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 16:43:08,737 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 16:43:08,737 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 16:43:08,737 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 16:43:08,737 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 16:43:08,737 - __main__ - INFO - ==================================================
+2026-03-08 16:43:08,803 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 16:43:08,804 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 16:43:08,806 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 16:43:09,168 - __main__ - INFO - ==================================================
+2026-03-08 16:43:09,169 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 16:43:09,169 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 16:43:09,169 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 16:43:09,169 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 16:43:09,169 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 16:43:09,170 - __main__ - INFO - ==================================================
+2026-03-08 16:43:09,208 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 16:43:09,212 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 17:05:19,619 - __main__ - INFO - ==================================================
+2026-03-08 17:05:19,620 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 17:05:19,621 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 17:05:19,621 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 17:05:19,621 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 17:05:19,621 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 17:05:19,621 - __main__ - INFO - ==================================================
+2026-03-08 17:05:19,701 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 17:05:19,701 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 17:05:19,704 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 17:05:20,099 - __main__ - INFO - ==================================================
+2026-03-08 17:05:20,100 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 17:05:20,100 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 17:05:20,100 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 17:05:20,100 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 17:05:20,101 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 17:05:20,101 - __main__ - INFO - ==================================================
+2026-03-08 17:05:20,132 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 17:05:20,138 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 18:04:46,821 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:04:46] "GET / HTTP/1.1" 200 -
+2026-03-08 18:04:47,061 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:04:47] "GET /static/img/logo.png HTTP/1.1" 200 -
+2026-03-08 18:04:47,088 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:04:47] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-08 18:04:54,527 - __main__ - ERROR - Erro na rota leitura: No filter named 'nl2br' found.
+2026-03-08 18:04:54,528 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:04:54] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 18:04:54,567 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:04:54] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:04:54,571 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:04:54] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 18:05:03,473 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:05:03] "GET / HTTP/1.1" 200 -
+2026-03-08 18:05:03,511 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:05:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:05:03,515 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:05:03] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 18:05:20,411 - __main__ - WARNING - Tentativa de acesso inválido: Devocional_Onde_Está_o_Espírito.pdf
+2026-03-08 18:05:20,413 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:05:20] "[33mGET /baixar/Devocional_Onde_Está_o_Espírito.pdf HTTP/1.1[0m" 404 -
+2026-03-08 18:05:30,861 - __main__ - WARNING - Tentativa de acesso inválido: Devocional_Onde_Está_o_Espírito.pdf
+2026-03-08 18:05:30,862 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:05:30] "[33mGET /baixar/Devocional_Onde_Está_o_Espírito.pdf HTTP/1.1[0m" 404 -
+2026-03-08 18:05:50,411 - __main__ - ERROR - Erro na rota leitura: No filter named 'nl2br' found.
+2026-03-08 18:05:50,415 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:05:50] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 18:05:50,454 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:05:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:05:50,465 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:05:50] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 18:06:09,010 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:06:09] "GET / HTTP/1.1" 200 -
+2026-03-08 18:06:09,054 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:06:09] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:06:09,071 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:06:09] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 18:10:13,955 - __main__ - INFO - Devocional carregado: ID=20260101112903
+2026-03-08 18:10:13,957 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:10:13] "GET /carregar/20260101112903 HTTP/1.1" 200 -
+2026-03-08 18:10:19,209 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:10:19] "GET / HTTP/1.1" 200 -
+2026-03-08 18:10:19,250 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:10:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:10:19,259 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:10:19] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 18:24:15,977 - __main__ - INFO - Iniciando geração do devocional: 'O Espírito Santo: Seu Mestre I...'
+2026-03-08 18:24:15,989 - __main__ - INFO - Modo de fonte selecionado: compact (volume: 1303 caracteres)
+2026-03-08 18:24:17,415 - __main__ - INFO - PDF salvo: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf\Devocional_O_Espírito_Santo_Se.pdf
+2026-03-08 18:24:17,475 - __main__ - INFO - Total de imagens salvas: 4
+2026-03-08 18:24:17,493 - __main__ - INFO - Devocional salvo no histórico: ID=20260308182417
+2026-03-08 18:24:17,497 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:24:17] "POST /gerar HTTP/1.1" 200 -
+2026-03-08 18:24:31,928 - __main__ - ERROR - Erro na rota leitura: No filter named 'nl2br' found.
+2026-03-08 18:24:31,929 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:24:31] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 18:24:32,009 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:24:32] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:24:32,025 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:24:32] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 18:24:43,298 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:24:43] "GET / HTTP/1.1" 200 -
+2026-03-08 18:24:43,344 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:24:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:24:43,350 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:24:43] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 18:26:48,507 - __main__ - ERROR - Erro na rota leitura: No filter named 'nl2br' found.
+2026-03-08 18:26:48,509 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:26:48] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 18:26:48,565 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:26:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:26:48,575 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:26:48] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 18:30:01,504 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:30:01] "GET / HTTP/1.1" 200 -
+2026-03-08 18:30:01,555 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:30:01] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:30:01,564 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:30:01] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 18:31:12,762 - __main__ - ERROR - Erro na rota leitura: No filter named 'nl2br' found.
+2026-03-08 18:31:12,764 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:31:12] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 18:31:12,814 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:31:12] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:31:12,825 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:31:12] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 18:39:36,878 - __main__ - INFO - ==================================================
+2026-03-08 18:39:36,879 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 18:39:36,880 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 18:39:36,881 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 18:39:36,881 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 18:39:36,881 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 18:39:36,881 - __main__ - INFO - ==================================================
+2026-03-08 18:39:36,944 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 18:39:36,944 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 18:39:36,946 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 18:39:37,403 - __main__ - INFO - ==================================================
+2026-03-08 18:39:37,404 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 18:39:37,405 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 18:39:37,405 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 18:39:37,406 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 18:39:37,406 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 18:39:37,406 - __main__ - INFO - ==================================================
+2026-03-08 18:39:37,433 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 18:39:37,437 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 18:39:58,889 - __main__ - INFO - Exibindo devocional: ID=20260308182417, Tema='O Espírito Santo: Seu Mestre I...'
+2026-03-08 18:39:58,911 - __main__ - ERROR - Erro na rota leitura: Unexpected end of template. Jinja was looking for the following tags: 'elif' or 'else' or 'endif'. The innermost block that needs to be closed is 'if'.
+2026-03-08 18:39:58,950 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:39:58] "[35m[1mGET /leitura HTTP/1.1[0m" 500 -
+2026-03-08 18:39:59,161 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:39:59] "GET /leitura?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-03-08 18:39:59,169 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:39:59] "GET /leitura?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-03-08 18:39:59,261 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:39:59] "GET /leitura?__debugger__=yes&cmd=resource&f=console.png&s=FfxGl6aIscU8i5JKAHep HTTP/1.1" 200 -
+2026-03-08 18:39:59,264 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:39:59] "GET /leitura?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-03-08 18:39:59,344 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:39:59] "[36mGET /leitura?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-08 18:40:05,522 - __main__ - INFO - Exibindo devocional: ID=20260308182417, Tema='O Espírito Santo: Seu Mestre I...'
+2026-03-08 18:40:05,526 - __main__ - ERROR - Erro na rota leitura: Unexpected end of template. Jinja was looking for the following tags: 'elif' or 'else' or 'endif'. The innermost block that needs to be closed is 'if'.
+2026-03-08 18:40:05,541 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:40:05] "[35m[1mGET /leitura HTTP/1.1[0m" 500 -
+2026-03-08 18:40:05,581 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:40:05] "[36mGET /leitura?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:40:05,584 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:40:05] "[36mGET /leitura?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-08 18:40:05,730 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:40:05] "[36mGET /leitura?__debugger__=yes&cmd=resource&f=console.png&s=FfxGl6aIscU8i5JKAHep HTTP/1.1[0m" 304 -
+2026-03-08 18:40:05,736 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:40:05] "[36mGET /leitura?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-08 18:40:05,809 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:40:05] "[36mGET /leitura?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-08 18:42:45,387 - __main__ - INFO - ==================================================
+2026-03-08 18:42:45,388 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 18:42:45,389 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 18:42:45,389 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 18:42:45,389 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 18:42:45,390 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 18:42:45,390 - __main__ - INFO - ==================================================
+2026-03-08 18:42:45,449 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 18:42:45,449 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 18:42:45,452 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 18:42:45,811 - __main__ - INFO - ==================================================
+2026-03-08 18:42:45,811 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 18:42:45,812 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 18:42:45,812 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 18:42:45,813 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 18:42:45,813 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 18:42:45,814 - __main__ - INFO - ==================================================
+2026-03-08 18:42:45,837 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 18:42:45,840 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 18:42:56,425 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:42:56] "GET / HTTP/1.1" 200 -
+2026-03-08 18:42:56,548 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:42:56] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-08 18:42:56,551 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:42:56] "GET /static/img/logo.png HTTP/1.1" 200 -
+2026-03-08 18:42:59,344 - __main__ - INFO - Exibindo devocional: ID=20260308182417, Tema='O Espírito Santo: Seu Mestre I...'
+2026-03-08 18:42:59,358 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:42:59] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 18:42:59,399 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:42:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 18:42:59,408 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:42:59] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 18:43:14,936 - __main__ - WARNING - Tentativa de acesso inválido: Devocional_Onde_Está_o_Espírito.pdf
+2026-03-08 18:43:14,938 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 18:43:14] "[33mGET /baixar/Devocional_Onde_Está_o_Espírito.pdf HTTP/1.1[0m" 404 -
+2026-03-08 19:11:00,274 - __main__ - INFO - ==================================================
+2026-03-08 19:11:00,276 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:11:00,276 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:11:00,277 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:11:00,277 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:11:00,278 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:11:00,278 - __main__ - INFO - ==================================================
+2026-03-08 19:11:00,332 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 19:11:00,333 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 19:11:00,334 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:11:00,834 - __main__ - INFO - ==================================================
+2026-03-08 19:11:00,835 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:11:00,836 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:11:00,837 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:11:00,838 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:11:00,838 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:11:00,840 - __main__ - INFO - ==================================================
+2026-03-08 19:11:00,876 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:11:00,880 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:11:11,030 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:11] "GET / HTTP/1.1" 200 -
+2026-03-08 19:11:11,202 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:11] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:11:11,224 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:11:16,109 - __main__ - ERROR - Erro na biblioteca: biblioteca.html
+2026-03-08 19:11:16,129 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:16] "[35m[1mGET /biblioteca HTTP/1.1[0m" 500 -
+2026-03-08 19:11:16,182 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:16] "GET /biblioteca?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-03-08 19:11:16,198 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:16] "GET /biblioteca?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-03-08 19:11:16,268 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:16] "GET /biblioteca?__debugger__=yes&cmd=resource&f=console.png&s=RSEj61T1MKQRckTkytRk HTTP/1.1" 200 -
+2026-03-08 19:11:16,269 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:16] "GET /biblioteca?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-03-08 19:11:16,355 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:16] "[36mGET /biblioteca?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-08 19:11:21,782 - __main__ - INFO - Exibindo devocional: ID=20260308182417, Tema='O Espírito Santo: Seu Mestre I...'
+2026-03-08 19:11:21,797 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:21] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 19:11:21,841 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:11:21,852 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:11:21] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:12:00,417 - __main__ - ERROR - Erro na biblioteca: biblioteca.html
+2026-03-08 19:12:00,429 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:12:00] "[35m[1mGET /biblioteca HTTP/1.1[0m" 500 -
+2026-03-08 19:12:00,476 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:12:00] "[36mGET /biblioteca?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:12:00,484 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:12:00] "[36mGET /biblioteca?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-08 19:12:00,611 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:12:00] "[36mGET /biblioteca?__debugger__=yes&cmd=resource&f=console.png&s=RSEj61T1MKQRckTkytRk HTTP/1.1[0m" 304 -
+2026-03-08 19:12:00,619 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:12:00] "[36mGET /biblioteca?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-08 19:17:33,620 - __main__ - INFO - ==================================================
+2026-03-08 19:17:33,621 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:17:33,621 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:17:33,621 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:17:33,622 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:17:33,622 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:17:33,622 - __main__ - INFO - ==================================================
+2026-03-08 19:17:33,683 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 19:17:33,684 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 19:17:33,686 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:17:34,036 - __main__ - INFO - ==================================================
+2026-03-08 19:17:34,037 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:17:34,037 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:17:34,038 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:17:34,038 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:17:34,039 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:17:34,039 - __main__ - INFO - ==================================================
+2026-03-08 19:17:34,062 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:17:34,067 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:17:42,007 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:17:42] "GET / HTTP/1.1" 200 -
+2026-03-08 19:17:42,116 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:17:42] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:17:42,130 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:17:42] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-08 19:17:47,948 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:17:47] "GET /biblioteca HTTP/1.1" 200 -
+2026-03-08 19:17:47,999 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:17:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:17:48,015 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:17:48] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:18:23,978 - __main__ - INFO - Exibindo devocional: ID=20260308182417, Tema='O Espírito Santo: Seu Mestre I...'
+2026-03-08 19:18:23,989 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:18:23] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 19:18:24,044 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:18:24] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:18:24,053 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:18:24] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:21:53,914 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:21:53] "GET /biblioteca HTTP/1.1" 200 -
+2026-03-08 19:21:53,951 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:21:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:21:53,963 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:21:53] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:22:21,027 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:22:21] "GET / HTTP/1.1" 200 -
+2026-03-08 19:22:21,076 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:22:21] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:22:21,082 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:22:21] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:26:58,363 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\database.py', reloading
+2026-03-08 19:26:58,617 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:27:00,357 - __main__ - INFO - ==================================================
+2026-03-08 19:27:00,358 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:27:00,359 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:27:00,360 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:27:00,361 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:27:00,361 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:27:00,361 - __main__ - INFO - ==================================================
+2026-03-08 19:27:00,433 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:27:00,437 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:28:45,962 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\database.py', reloading
+2026-03-08 19:28:46,019 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:28:46,412 - __main__ - INFO - ==================================================
+2026-03-08 19:28:46,413 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:28:46,413 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:28:46,414 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:28:46,415 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:28:46,415 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:28:46,416 - __main__ - INFO - ==================================================
+2026-03-08 19:28:46,451 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:28:46,455 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:28:58,009 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\database.py', reloading
+2026-03-08 19:28:58,070 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:28:58,462 - __main__ - INFO - ==================================================
+2026-03-08 19:28:58,463 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:28:58,463 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:28:58,464 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:28:58,464 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:28:58,464 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:28:58,465 - __main__ - INFO - ==================================================
+2026-03-08 19:28:58,491 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:28:58,494 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:29:00,672 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\database.py', reloading
+2026-03-08 19:29:00,746 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:29:01,138 - __main__ - INFO - ==================================================
+2026-03-08 19:29:01,138 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:29:01,139 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:29:01,139 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:29:01,140 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:29:01,140 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:29:01,140 - __main__ - INFO - ==================================================
+2026-03-08 19:29:01,168 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:29:01,170 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:31:33,658 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 19:31:33,719 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:31:34,395 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:31:34,401 - __main__ - INFO - ==================================================
+2026-03-08 19:31:34,402 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:31:34,402 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:31:34,403 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:31:34,403 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:31:34,403 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:31:34,404 - __main__ - INFO - ==================================================
+2026-03-08 19:31:34,429 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:31:34,432 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:32:39,443 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\migrar_dados.py', reloading
+2026-03-08 19:32:39,526 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:32:39,946 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:32:39,950 - __main__ - INFO - ==================================================
+2026-03-08 19:32:39,951 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:32:39,951 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:32:39,951 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:32:39,951 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:32:39,952 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:32:39,952 - __main__ - INFO - ==================================================
+2026-03-08 19:32:39,982 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:32:39,985 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:32:41,109 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\migrar_dados.py', reloading
+2026-03-08 19:32:41,192 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:32:41,673 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:32:41,678 - __main__ - INFO - ==================================================
+2026-03-08 19:32:41,678 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:32:41,679 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:32:41,679 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:32:41,679 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:32:41,680 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:32:41,680 - __main__ - INFO - ==================================================
+2026-03-08 19:32:41,712 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:32:41,715 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:34:02,722 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:34:02,777 - __main__ - INFO - ==================================================
+2026-03-08 19:34:02,778 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:34:02,779 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:34:02,779 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:34:02,779 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:34:02,780 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:34:02,780 - __main__ - INFO - ==================================================
+2026-03-08 19:34:02,832 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 19:34:02,832 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 19:34:02,835 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:34:03,268 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:34:03,276 - __main__ - INFO - ==================================================
+2026-03-08 19:34:03,278 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:34:03,279 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:34:03,281 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:34:03,282 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:34:03,282 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:34:03,283 - __main__ - INFO - ==================================================
+2026-03-08 19:34:03,317 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:34:03,321 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:34:22,388 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:22] "GET / HTTP/1.1" 200 -
+2026-03-08 19:34:22,546 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:34:22,549 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:22] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:34:33,225 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:33] "GET /biblioteca HTTP/1.1" 200 -
+2026-03-08 19:34:33,271 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:33] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:34:33,285 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:33] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:34:47,789 - __main__ - INFO - Exibindo devocional: ID=20260116114347, Tema='Devocional_O_caminho_da_vida_J...'
+2026-03-08 19:34:47,801 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:47] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 19:34:47,843 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:47] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:34:47,852 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:47] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:34:56,999 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:56] "GET /biblioteca HTTP/1.1" 200 -
+2026-03-08 19:34:57,049 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:57] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:34:57,056 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:34:57] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:35:00,834 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:00] "GET /ler/20260116114347 HTTP/1.1" 200 -
+2026-03-08 19:35:00,886 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:00] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:35:00,893 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:00] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:35:06,270 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:06] "GET /ler/20260116114323 HTTP/1.1" 200 -
+2026-03-08 19:35:06,308 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:06] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:35:06,319 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:06] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:35:07,875 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:07] "GET /ler/20260116112903 HTTP/1.1" 200 -
+2026-03-08 19:35:07,914 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:07] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:35:07,920 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:07] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:35:11,843 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:11] "GET /biblioteca HTTP/1.1" 200 -
+2026-03-08 19:35:11,877 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:11] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:35:11,884 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:11] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:35:19,388 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:19] "GET / HTTP/1.1" 200 -
+2026-03-08 19:35:19,435 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 19:35:19,441 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:35:19] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:39:20,621 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\auth.py', reloading
+2026-03-08 19:39:20,806 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:39:21,285 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:39:21,291 - __main__ - INFO - ==================================================
+2026-03-08 19:39:21,292 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:39:21,293 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:39:21,293 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:39:21,294 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:39:21,294 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:39:21,294 - __main__ - INFO - ==================================================
+2026-03-08 19:39:21,336 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:39:21,339 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:40:17,987 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 19:40:18,096 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:40:19,006 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:40:19,015 - __main__ - INFO - ==================================================
+2026-03-08 19:40:19,016 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:40:19,016 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:40:19,017 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:40:19,017 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:40:19,017 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:40:19,017 - __main__ - INFO - ==================================================
+2026-03-08 19:40:19,054 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:40:19,061 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:40:20,260 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 19:40:20,348 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:40:20,818 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:40:20,823 - __main__ - INFO - ==================================================
+2026-03-08 19:40:20,823 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:40:20,824 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:40:20,824 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:40:20,825 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:40:20,825 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:40:20,825 - __main__ - INFO - ==================================================
+2026-03-08 19:40:20,853 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:40:20,856 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:43:44,230 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:43:44] "GET / HTTP/1.1" 200 -
+2026-03-08 19:43:44,452 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:43:44] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:43:44,467 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:43:44] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-08 19:47:56,064 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\config_prod.py', reloading
+2026-03-08 19:47:56,308 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:47:57,001 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:47:57,174 - __main__ - INFO - ==================================================
+2026-03-08 19:47:57,175 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:47:57,175 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:47:57,176 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:47:57,176 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:47:57,176 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:47:57,176 - __main__ - INFO - ==================================================
+2026-03-08 19:47:57,240 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:47:57,243 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:49:59,406 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\database.py', reloading
+2026-03-08 19:49:59,478 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:49:59,918 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:49:59,927 - __main__ - INFO - ==================================================
+2026-03-08 19:49:59,927 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:49:59,928 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:49:59,929 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:49:59,929 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:49:59,929 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:49:59,930 - __main__ - INFO - ==================================================
+2026-03-08 19:50:00,003 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:50:00,024 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:50:03,343 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\database.py', reloading
+2026-03-08 19:50:03,406 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:50:03,837 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:50:03,841 - __main__ - INFO - ==================================================
+2026-03-08 19:50:03,841 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:50:03,842 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:50:03,842 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:50:03,843 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:50:03,843 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:50:03,843 - __main__ - INFO - ==================================================
+2026-03-08 19:50:03,875 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:50:03,877 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:57:54,297 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 19:57:54,464 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:57:55,039 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:57:55,045 - __main__ - INFO - ==================================================
+2026-03-08 19:57:55,045 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:57:55,046 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:57:55,046 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:57:55,047 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:57:55,047 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:57:55,047 - __main__ - INFO - ==================================================
+2026-03-08 19:57:55,073 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:57:55,076 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:58:01,428 - werkzeug - INFO -  * Detected change in 'c:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 19:58:01,494 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:58:01,882 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:58:01,888 - __main__ - INFO - ==================================================
+2026-03-08 19:58:01,888 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:58:01,889 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:58:01,889 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:58:01,890 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:58:01,890 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:58:01,890 - __main__ - INFO - ==================================================
+2026-03-08 19:58:01,913 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:58:01,915 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:58:38,118 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:58:38,123 - __main__ - INFO - ==================================================
+2026-03-08 19:58:38,123 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:58:38,124 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:58:38,124 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:58:38,125 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:58:38,125 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:58:38,126 - __main__ - INFO - ==================================================
+2026-03-08 19:58:38,169 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 19:58:38,170 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 19:58:38,172 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:58:38,526 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:58:38,530 - __main__ - INFO - ==================================================
+2026-03-08 19:58:38,531 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:58:38,531 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:58:38,532 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:58:38,532 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:58:38,533 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:58:38,533 - __main__ - INFO - ==================================================
+2026-03-08 19:58:38,554 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:58:38,557 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:59:46,543 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:59:46,547 - __main__ - INFO - ==================================================
+2026-03-08 19:59:46,548 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:59:46,548 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:59:46,548 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:59:46,549 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:59:46,549 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:59:46,549 - __main__ - INFO - ==================================================
+2026-03-08 19:59:46,592 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 19:59:46,592 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 19:59:46,594 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 19:59:46,935 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 19:59:46,939 - __main__ - INFO - ==================================================
+2026-03-08 19:59:46,939 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 19:59:46,939 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 19:59:46,940 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 19:59:46,940 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 19:59:46,940 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 19:59:46,940 - __main__ - INFO - ==================================================
+2026-03-08 19:59:46,964 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 19:59:46,968 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 19:59:54,915 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:59:54] "GET / HTTP/1.1" 200 -
+2026-03-08 19:59:55,075 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:59:55] "[36mGET /static/img/logo.png HTTP/1.1[0m" 304 -
+2026-03-08 19:59:55,075 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 19:59:55] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 20:13:00,202 - __main__ - INFO - ==================================================
+2026-03-08 20:13:00,204 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:13:00,204 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:13:00,205 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:13:00,206 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:13:00,206 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:13:00,206 - __main__ - INFO - ==================================================
+2026-03-08 20:16:40,911 - __main__ - INFO - ==================================================
+2026-03-08 20:16:40,912 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:16:40,913 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:16:40,913 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:16:40,914 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:16:40,914 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:16:40,914 - __main__ - INFO - ==================================================
+2026-03-08 20:16:44,981 - __main__ - INFO - ==================================================
+2026-03-08 20:16:44,982 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:16:44,984 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:16:44,985 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:16:44,986 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:16:44,986 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:16:44,986 - __main__ - INFO - ==================================================
+2026-03-08 20:37:19,913 - __main__ - INFO - ==================================================
+2026-03-08 20:37:19,915 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:37:19,916 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:37:19,917 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:37:19,917 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:37:19,917 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:37:19,918 - __main__ - INFO - ==================================================
+2026-03-08 20:37:20,033 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 20:37:20,034 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 20:37:20,039 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:37:20,519 - __main__ - INFO - ==================================================
+2026-03-08 20:37:20,520 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:37:20,520 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:37:20,521 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:37:20,521 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:37:20,521 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:37:20,522 - __main__ - INFO - ==================================================
+2026-03-08 20:37:20,553 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:37:20,557 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:37:33,539 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:37:33] "GET / HTTP/1.1" 200 -
+2026-03-08 20:37:33,768 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:37:33] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-08 20:37:42,527 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:37:42] "GET /biblioteca HTTP/1.1" 200 -
+2026-03-08 20:37:42,576 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:37:42] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 20:37:48,401 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:37:48] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 20:37:48,442 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:37:48] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 20:37:50,021 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:37:50] "GET / HTTP/1.1" 200 -
+2026-03-08 20:37:50,063 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:37:50] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 20:38:38,268 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 20:38:38,339 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:38:38,891 - __main__ - INFO - ==================================================
+2026-03-08 20:38:38,892 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:38:38,892 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:38:38,892 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:38:38,893 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:38:38,894 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:38:38,894 - __main__ - INFO - ==================================================
+2026-03-08 20:38:38,936 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:38:38,938 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:38:41,172 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 20:38:41,256 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:38:41,626 - __main__ - INFO - ==================================================
+2026-03-08 20:38:41,626 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:38:41,627 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:38:41,627 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:38:41,627 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:38:41,628 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:38:41,628 - __main__ - INFO - ==================================================
+2026-03-08 20:38:41,653 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:38:41,655 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:38:46,991 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 20:38:47,068 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:38:47,477 - __main__ - INFO - ==================================================
+2026-03-08 20:38:47,478 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:38:47,478 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:38:47,479 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:38:47,479 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:38:47,479 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:38:47,480 - __main__ - INFO - ==================================================
+2026-03-08 20:38:47,506 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:38:47,509 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:38:51,769 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 20:38:51,826 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:38:52,240 - __main__ - INFO - ==================================================
+2026-03-08 20:38:52,240 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:38:52,241 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:38:52,241 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:38:52,242 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:38:52,242 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:38:52,243 - __main__ - INFO - ==================================================
+2026-03-08 20:38:52,267 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:38:52,270 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:38:56,517 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 20:38:56,570 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:38:56,949 - __main__ - INFO - ==================================================
+2026-03-08 20:38:56,950 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:38:56,950 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:38:56,951 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:38:56,951 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:38:56,951 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:38:56,951 - __main__ - INFO - ==================================================
+2026-03-08 20:38:56,971 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:38:56,973 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:39:03,313 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 20:39:03,361 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:39:03,747 - __main__ - INFO - ==================================================
+2026-03-08 20:39:03,747 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:39:03,748 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:39:03,748 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:39:03,748 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:39:03,748 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:39:03,749 - __main__ - INFO - ==================================================
+2026-03-08 20:39:03,771 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:39:03,773 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:39:09,075 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 20:39:09,133 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:39:09,537 - __main__ - INFO - ==================================================
+2026-03-08 20:39:09,538 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:39:09,538 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:39:09,538 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:39:09,538 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:39:09,539 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:39:09,539 - __main__ - INFO - ==================================================
+2026-03-08 20:39:09,561 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:39:09,564 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:39:12,774 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 20:39:12,823 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:39:13,213 - __main__ - INFO - ==================================================
+2026-03-08 20:39:13,214 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:39:13,214 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:39:13,214 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:39:13,214 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:39:13,215 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:39:13,215 - __main__ - INFO - ==================================================
+2026-03-08 20:39:13,238 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:39:13,241 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:39:18,538 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 20:39:18,593 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:39:18,983 - __main__ - INFO - ==================================================
+2026-03-08 20:39:18,984 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:39:18,984 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:39:18,985 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:39:18,985 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:39:18,985 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:39:18,985 - __main__ - INFO - ==================================================
+2026-03-08 20:39:19,010 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:39:19,012 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:39:26,394 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 20:39:26,442 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:39:26,844 - __main__ - INFO - ==================================================
+2026-03-08 20:39:26,845 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:39:26,845 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:39:26,845 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:39:26,846 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:39:26,846 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:39:26,846 - __main__ - INFO - ==================================================
+2026-03-08 20:39:26,875 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:39:26,878 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:39:33,251 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\app.py', reloading
+2026-03-08 20:39:33,306 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:39:33,689 - __main__ - INFO - ==================================================
+2026-03-08 20:39:33,690 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:39:33,690 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:39:33,690 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:39:33,691 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:39:33,691 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:39:33,691 - __main__ - INFO - ==================================================
+2026-03-08 20:39:33,715 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:39:33,718 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:41:05,889 - werkzeug - INFO -  * Detected change in 'C:\\Users\\davit\\OneDrive\\ANO\\projeto_devocional_v1\\database.py', reloading
+2026-03-08 20:41:05,957 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:41:06,390 - __main__ - INFO - ==================================================
+2026-03-08 20:41:06,390 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:41:06,391 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:41:06,391 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:41:06,391 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:41:06,392 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:41:06,392 - __main__ - INFO - ==================================================
+2026-03-08 20:41:06,418 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:41:06,420 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:47:59,183 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 20:47:59,189 - __main__ - INFO - ==================================================
+2026-03-08 20:47:59,189 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:47:59,189 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:47:59,190 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:47:59,190 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:47:59,191 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:47:59,191 - __main__ - INFO - ==================================================
+2026-03-08 20:47:59,256 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 20:47:59,257 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 20:47:59,259 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 20:47:59,708 - database - INFO - Banco de dados inicializado com sucesso
+2026-03-08 20:47:59,712 - __main__ - INFO - ==================================================
+2026-03-08 20:47:59,713 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 20:47:59,713 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 20:47:59,714 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 20:47:59,714 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 20:47:59,714 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 20:47:59,715 - __main__ - INFO - ==================================================
+2026-03-08 20:47:59,747 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 20:47:59,750 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 20:48:15,318 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:48:15] "GET / HTTP/1.1" 200 -
+2026-03-08 20:48:15,472 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:48:15] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-08 20:48:19,567 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:48:19] "GET /biblioteca HTTP/1.1" 200 -
+2026-03-08 20:48:19,608 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:48:19] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 20:48:22,591 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:48:22] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 20:48:22,650 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:48:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 20:48:29,506 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:48:29] "GET / HTTP/1.1" 200 -
+2026-03-08 20:48:29,546 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 20:48:29] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 21:15:13,882 - modules.database_duckdb - INFO - Banco de dados inicializado com sucesso
+2026-03-08 21:15:13,887 - __main__ - INFO - ==================================================
+2026-03-08 21:15:13,887 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 21:15:13,888 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 21:15:13,888 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 21:15:13,889 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 21:15:13,889 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 21:15:13,889 - __main__ - INFO - ==================================================
+2026-03-08 21:15:13,971 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-08 21:15:13,972 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-08 21:15:13,974 - werkzeug - INFO -  * Restarting with stat
+2026-03-08 21:15:14,409 - modules.database_duckdb - INFO - Banco de dados inicializado com sucesso
+2026-03-08 21:15:14,413 - __main__ - INFO - ==================================================
+2026-03-08 21:15:14,414 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-08 21:15:14,414 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-08 21:15:14,414 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-08 21:15:14,415 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-08 21:15:14,415 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-08 21:15:14,415 - __main__ - INFO - ==================================================
+2026-03-08 21:15:14,444 - werkzeug - WARNING -  * Debugger is active!
+2026-03-08 21:15:14,447 - werkzeug - INFO -  * Debugger PIN: 480-562-742
+2026-03-08 21:15:22,784 - __main__ - ERROR - Erro ao carregar: 'Database' object has no attribute 'listar_todos'
+2026-03-08 21:15:22,816 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 21:15:22] "GET / HTTP/1.1" 200 -
+2026-03-08 21:15:22,973 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 21:15:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 21:15:41,220 - __main__ - ERROR - Erro ao carregar: 'Database' object has no attribute 'listar_todos'
+2026-03-08 21:15:41,234 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 21:15:41] "GET /biblioteca HTTP/1.1" 200 -
+2026-03-08 21:15:41,296 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 21:15:41] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 21:15:43,372 - __main__ - ERROR - Erro ao carregar: 'Database' object has no attribute 'listar_todos'
+2026-03-08 21:15:43,386 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 21:15:43] "GET /leitura HTTP/1.1" 200 -
+2026-03-08 21:15:43,425 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 21:15:43] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-08 21:15:45,433 - __main__ - ERROR - Erro ao carregar: 'Database' object has no attribute 'listar_todos'
+2026-03-08 21:15:45,435 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 21:15:45] "GET / HTTP/1.1" 200 -
+2026-03-08 21:15:45,469 - werkzeug - INFO - 127.0.0.1 - - [08/Mar/2026 21:15:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-14 10:10:36,990 - modules.database_duckdb - INFO - Banco de dados inicializado com sucesso
+2026-03-14 10:10:37,002 - __main__ - INFO - ==================================================
+2026-03-14 10:10:37,004 - __main__ - INFO - Iniciando Devocional App v2.0
+2026-03-14 10:10:37,004 - __main__ - INFO - Diretório base: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1
+2026-03-14 10:10:37,005 - __main__ - INFO - Arquivo de dados: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\data\devocionais.json
+2026-03-14 10:10:37,006 - __main__ - INFO - Pasta de PDFs: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\pdf
+2026-03-14 10:10:37,007 - __main__ - INFO - Pasta de imagens: C:\Users\davit\OneDrive\ANO\projeto_devocional_v1\output\imagens
+2026-03-14 10:10:37,007 - __main__ - INFO - ==================================================

@@ -1,0 +1,144 @@
+
+{% extends "base.html" %}
+
+{% block title %}Leitura do Dia{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>📖 Leitura do Dia</h1>
+        <p class="subtitle">Devocional para meditação e edificação</p>
+    </div>
+
+    {% if hoje %}
+    <!-- Card Principal - Destaque -->
+    <div class="devocional-destaque">
+        <div class="destaque-header">
+            <span class="destaque-badge">📅 {{ hoje.data_br }}</span>
+            <span class="destaque-label">Devocional de Hoje</span>
+        </div>
+        
+        <h2 class="destaque-tema">"{{ hoje.tema }}"</h2>
+        
+        {% if hoje.ref %}
+        <p class="destaque-ref">{{ hoje.ref }}</p>
+        {% endif %}
+        
+        {% if hoje.versiculo %}
+        <div class="destaque-versiculo">
+            <blockquote>"{{ hoje.versiculo }}"</blockquote>
+        </div>
+        {% endif %}
+        
+        <div class="destaque-conteudo">
+            {% if hoje.mensagem %}
+            <div class="conteudo-secao">
+                <h3>📝 Mensagem</h3>
+                <p>{{ hoje.mensagem }}</p>
+            </div>
+            {% endif %}
+            
+            {% if hoje.aplicacao %}
+            <div class="conteudo-secao">
+                <h3>💡 Aplicação Prática</h3>
+                <p>{{ hoje.aplicacao }}</p>
+            </div>
+            {% endif %}
+            
+            {% if hoje.oracao %}
+            <div class="conteudo-secao oracao">
+                <h3>🙏 Oração</h3>
+                <p>{{ hoje.oracao }}</p>
+            </div>
+            {% endif %}
+            
+            {% if hoje.frase %}
+            <div class="conteudo-secao frase-impacto">
+                <h3>✨ Frase de Impacto</h3>
+                <blockquote class="frase-destaque">"{{ hoje.frase }}"</blockquote>
+            </div>
+            {% endif %}
+        </div>
+        
+        <!-- Downloads -->
+        {% if hoje.pdf_name %}
+        <div class="destaque-downloads">
+            <a href="{{ url_for('baixar_pdf', filename=hoje.pdf_name) }}" class="btn btn-primary btn-large" download>
+                ⬇️ Baixar PDF
+            </a>
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- Leituras do Dia -->
+    {% if hoje.manha or hoje.tarde or hoje.noite %}
+    <div class="leituras-section">
+        <h2>📚 Leituras ao Longo do Dia</h2>
+        
+        <div class="leituras-grid">
+            {% if hoje.manha %}
+            <div class="leitura-card manha">
+                <div class="leitura-icon">🌅</div>
+                <h3>Manhã</h3>
+                <p>{{ hoje.manha }}</p>
+            </div>
+            {% endif %}
+            
+            {% if hoje.tarde %}
+            <div class="leitura-card tarde">
+                <div class="leitura-icon">☀️</div>
+                <h3>Tarde</h3>
+                <p>{{ hoje.tarde }}</p>
+            </div>
+            {% endif %}
+            
+            {% if hoje.noite %}
+            <div class="leitura-card noite">
+                <div class="leitura-icon">🌙</div>
+                <h3>Noite</h3>
+                <p>{{ hoje.noite }}</p>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    {% endif %}
+
+    {% else %}
+    <!-- Estado Vazio -->
+    <div class="empty-state large">
+        <div class="empty-icon">📖</div>
+        <h2>Nenhum devocional encontrado</h2>
+        <p>Ainda não foi criado nenhum devocional.</p>
+        <a href="{{ url_for('index') }}" class="btn btn-primary btn-large">
+            📝 Criar Devocional
+        </a>
+    </div>
+    {% endif %}
+
+    <!-- Histórico Anterior -->
+    {% if historico %}
+    <div class="historico-section">
+        <h2>📜 Devocionais Anteriores</h2>
+        
+        <div class="historico-list">
+            {% for item in historico %}
+            <div class="historico-item">
+                <div class="historico-info">
+                    <span class="historico-data">{{ item.data_br }}</span>
+                    <h4>{{ item.tema }}</h4>
+                    <p>{{ item.ref or 'Sem referência' }}</p>
+                </div>
+                <div class="historico-actions">
+                    {% if item.pdf_name %}
+                    <a href="{{ url_for('baixar_pdf', filename=item.pdf_name) }}" class="btn btn-small" download>
+                        📄 PDF
+                    </a>
+                    {% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

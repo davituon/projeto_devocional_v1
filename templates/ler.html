@@ -1,0 +1,187 @@
+
+{% extends "base.html" %}
+
+{% block title %}{{ devocional.tema if devocional else 'Leitura' }}{% endblock %}
+
+{% block content %}
+<div class="container">
+    {% if erro %}
+    <div class="error-message">
+        ❌ {{ erro }}
+        <br><br>
+        <a href="{{ url_for('biblioteca') }}" class="btn btn-primary">
+            ← Voltar para Biblioteca
+        </a>
+    </div>
+    
+    {% elif devocional %}
+    <!-- Navegação Superior -->
+    <div class="leitura-nav">
+        <a href="{{ url_for('biblioteca') }}" class="btn btn-small btn-secondary">
+            ← Biblioteca
+        </a>
+        
+        <div class="leitura-progresso">
+            {{ progresso.atual }} de {{ progresso.total }}
+        </div>
+        
+        <div class="leitura-botoes">
+            {% if anterior %}
+            <a href="{{ url_for('ler_devocional', id=anterior.id) }}" class="btn btn-small btn-secondary" title="{{ anterior.tema[:30] }}">
+                ← Anterior
+            </a>
+            {% endif %}
+            
+            {% if proximo %}
+            <a href="{{ url_for('ler_devocional', id=proximo.id) }}" class="btn btn-small btn-secondary" title="{{ proximo.tema[:30] }}">
+                Próximo →
+            </a>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Conteúdo do Devocional -->
+    <div class="devocional-ler">
+        <header class="ler-header">
+            <span class="ler-data">📅 {{ devocional.data_br }}</span>
+            <h1>{{ devocional.tema }}</h1>
+            {% if devocional.ref %}
+            <p class="ler-ref">{{ devocional.ref }}</p>
+            {% endif %}
+        </header>
+
+        {% if devocional.versiculo %}
+        <div class="ler-versiculo">
+            <blockquote>"{{ devocional.versiculo }}"</blockquote>
+        </div>
+        {% endif %}
+
+        <div class="ler-conteudo">
+            {% if devocional.mensagem %}
+            <section class="ler-secao">
+                <h2>📝 Mensagem</h2>
+                <p>{{ devocional.mensagem }}</p>
+            </section>
+            {% endif %}
+
+            {% if devocional.aplicacao %}
+            <section class="ler-secao">
+                <h2>💡 Aplicação Prática</h2>
+                <p>{{ devocional.aplicacao }}</p>
+            </section>
+            {% endif %}
+
+            {% if devocional.oracao %}
+            <section class="ler-secao oracao">
+                <h2>🙏 Oração</h2>
+                <p>{{ devocional.oracao }}</p>
+            </section>
+            {% endif %}
+
+            {% if devocional.frase %}
+            <section class="ler-secao frase">
+                <h2>✨ Frase de Impacto</h2>
+                <blockquote>"{{ devocional.frase }}"</blockquote>
+            </section>
+            {% endif %}
+        </div>
+
+        <!-- Leituras Complementares -->
+        {% if devocional.manha or devocional.tarde or devocional.noite %}
+        <div class="ler-complementares">
+            <h2>📚 Leituras do Dia</h2>
+            
+            {% if devocional.manha %}
+            <div class="comp-card manha">
+                <h3>🌅 Manhã</h3>
+                <p>{{ devocional.manha }}</p>
+            </div>
+            {% endif %}
+            
+            {% if devocional.tarde %}
+            <div class="comp-card tarde">
+                <h3>☀️ Tarde</h3>
+                <p>{{ devocional.tarde }}</p>
+            </div>
+            {% endif %}
+            
+            {% if devocional.noite %}
+            <div class="comp-card noite">
+                <h3>🌙 Noite</h3>
+                <p>{{ devocional.noite }}</p>
+            </div>
+            {% endif %}
+        </div>
+        {% endif %}
+
+        <!-- Ações -->
+        <div class="ler-acoes">
+            {% if devocional.pdf_name %}
+            <button onclick="abrirPDF('{{ devocional.pdf_name }}')" class="btn btn-primary btn-large">
+                📄 Abrir PDF
+            </button>
+            
+            <a href="{{ url_for('baixar_pdf', filename=devocional.pdf_name) }}" class="btn btn-secondary btn-large" download>
+                ⬇️ Download PDF
+            </a>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Visualizador de PDF (Modal) -->
+    <div id="pdfModal" class="modal" onclick="fecharPDF(event)">
+        <div class="modal-conteudo">
+            <div class="modal-header">
+                <h3>Visualizar PDF</h3>
+                <button onclick="fecharPDF()" class="btn-fechar">×</button>
+            </div>
+            <iframe id="pdfFrame" src="" frameborder="0"></iframe>
+        </div>
+    </div>
+
+    <!-- Navegação Inferior -->
+    <div class="leitura-nav inferior">
+        {% if anterior %}
+        <a href="{{ url_for('ler_devocional', id=anterior.id) }}" class="nav-anterior">
+            <span class="nav-label">← Anterior</span>
+            <span class="nav-tema">{{ anterior.tema[:40] }}{% if anterior.tema|length > 40 %}...{% endif %}</span>
+        </a>
+        {% endif %}
+        
+        {% if proximo %}
+        <a href="{{ url_for('ler_devocional', id=proximo.id) }}" class="nav-proximo">
+            <span class="nav-label">Próximo →</span>
+            <span class="nav-tema">{{ proximo.tema[:40] }}{% if proximo.tema|length > 40 %}...{% endif %}</span>
+        </a>
+        {% endif %}
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function abrirPDF(filename) {
+    const modal = document.getElementById('pdfModal');
+    const frame = document.getElementById('pdfFrame');
+    frame.src = '/pdf/' + filename;
+    modal.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+}
+
+function fecharPDF(event) {
+    if (event && event.target !== event.currentTarget) return;
+    
+    const modal = document.getElementById('pdfModal');
+    const frame = document.getElementById('pdfFrame');
+    frame.src = '';
+    modal.style.display = 'none';
+    document.body.style.overflow = 'auto';
+}
+
+// Fechar com ESC
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') fecharPDF();
+});
+</script>
+{% endblock %}

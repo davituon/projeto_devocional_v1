@@ -1,0 +1,330 @@
+
+{% extends "base.html" %}
+
+{% block title %}Criar Devocional{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>📝 Criar Novo Devocional</h1>
+        <p class="subtitle">Preencha os campos abaixo para gerar seu devocional em PDF e imagens</p>
+    </div>
+
+    <!-- Formulário Principal -->
+    <form id="devocionalForm" class="form-card">
+        <input type="hidden" id="devocionalId" name="id">
+
+        <!-- Seção: Informações Básicas -->
+        <div class="form-section">
+            <h3 class="section-title">📌 Informações Básicas</h3>
+            
+            <div class="form-row">
+                <div class="form-group flex-2">
+                    <label for="tema">Tema do Devocional *</label>
+                    <input type="text" id="tema" name="tema" required 
+                           placeholder="Ex: A Fé que Move Montanhas" maxlength="100">
+                </div>
+                <div class="form-group flex-1">
+                    <label for="ref">Referência Bíblica</label>
+                    <input type="text" id="ref" name="ref" 
+                           placeholder="Ex: Mateus 17:20" maxlength="50">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="versiculo">Versículo Principal *</label>
+                <textarea id="versiculo" name="versiculo" rows="2" required
+                          placeholder="Cole aqui o versículo principal..."></textarea>
+            </div>
+        </div>
+
+        <!-- Seção: Conteúdo Principal -->
+        <div class="form-section">
+            <h3 class="section-title">📖 Conteúdo Principal</h3>
+            
+            <div class="form-group">
+                <label for="mensagem">Mensagem *</label>
+                <textarea id="mensagem" name="mensagem" rows="6" required
+                          placeholder="Escreva a mensagem devocional..."></textarea>
+                <span class="char-count" id="mensagemCount">0 caracteres</span>
+            </div>
+
+            <div class="form-group">
+                <label for="aplicacao">Aplicação Prática *</label>
+                <textarea id="aplicacao" name="aplicacao" rows="4" required
+                          placeholder="Como aplicar esta mensagem no dia a dia?"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="oracao">Oração *</label>
+                <textarea id="oracao" name="oracao" rows="4" required
+                          placeholder="Escreva uma oração baseada no tema..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="frase">Frase de Impacto</label>
+                <input type="text" id="frase" name="frase" 
+                       placeholder="Uma frase curta e memorável..." maxlength="150">
+            </div>
+        </div>
+
+        <!-- Seção: Leituras Complementares -->
+        <div class="form-section">
+            <h3 class="section-title">📚 Leituras Complementares (Opcional)</h3>
+            <p class="section-hint">Adicione textos para leitura ao longo do dia</p>
+            
+            <div class="form-group">
+                <label for="manha">🌅 Manhã</label>
+                <textarea id="manha" name="manha" rows="4"
+                          placeholder="Texto para leitura matinal..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="tarde">☀️ Tarde</label>
+                <textarea id="tarde" name="tarde" rows="4"
+                          placeholder="Texto para leitura à tarde..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="noite">🌙 Noite</label>
+                <textarea id="noite" name="noite" rows="4"
+                          placeholder="Texto para leitura noturna..."></textarea>
+            </div>
+        </div>
+
+        <!-- Botões de Ação -->
+        <div class="form-actions">
+            <button type="button" class="btn btn-secondary" onclick="limparFormulario()">
+                🗑️ Limpar
+            </button>
+            <button type="submit" class="btn btn-primary" id="btnGerar">
+                ✨ Gerar Devocional
+            </button>
+        </div>
+    </form>
+
+    <!-- Área de Loading -->
+    <div id="loadingArea" class="loading-area hidden">
+        <div class="spinner"></div>
+        <p>Gerando seu devocional... ⏳</p>
+    </div>
+
+    <!-- Área de Resultado -->
+    <div id="resultadoArea" class="resultado-area hidden">
+        <div class="success-message">
+            ✅ Devocional gerado com sucesso!
+        </div>
+        
+        <div class="downloads-grid">
+            <div class="download-card">
+                <h4>📄 PDF Completo</h4>
+                <p>Baixe o devocional em formato PDF</p>
+                <a id="downloadPdf" href="#" class="btn btn-download" download>
+                    ⬇️ Baixar PDF
+                </a>
+            </div>
+            
+            <div class="download-card">
+                <h4>🖼️ Imagens</h4>
+                <p>Baixe as imagens individuais</p>
+                <div id="imagensList" class="imagens-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mensagem de Erro -->
+    <div id="erroArea" class="erro-area hidden">
+        <div class="error-message">
+            ❌ <span id="erroTexto">Ocorreu um erro</span>
+        </div>
+    </div>
+</div>
+
+<!-- Histórico -->
+<div class="container">
+    <div class="historico-section">
+        <h2>📜 Histórico de Devocionais</h2>
+        
+        {% if historico %}
+        <div class="historico-grid">
+            {% for item in historico %}
+            <div class="historico-card" data-id="{{ item.id }}">
+                <div class="historico-header">
+                    <span class="historico-data">{{ item.data_br }}</span>
+                    <div class="historico-actions">
+                        <button class="btn-icon" onclick="carregarDevocional('{{ item.id }}')" title="Editar">
+                            ✏️
+                        </button>
+                        <button class="btn-icon btn-delete" onclick="excluirDevocional('{{ item.id }}')" title="Excluir">
+                            🗑️
+                        </button>
+                    </div>
+                </div>
+                <h4 class="historico-tema">{{ item.tema }}</h4>
+                <p class="historico-ref">{{ item.ref or 'Sem referência' }}</p>
+                {% if item.pdf_name %}
+                <a href="{{ url_for('baixar_pdf', filename=item.pdf_name) }}" class="btn btn-small" download>
+                    📄 PDF
+                </a>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}
+        <div class="empty-state">
+            <p>Nenhum devocional criado ainda.</p>
+            <p>Preencha o formulário acima para começar! ✨</p>
+        </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+// Contador de caracteres
+document.getElementById('mensagem').addEventListener('input', function() {
+    document.getElementById('mensagemCount').textContent = this.value.length + ' caracteres';
+});
+
+// Submit do formulário
+document.getElementById('devocionalForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    const btnGerar = document.getElementById('btnGerar');
+    const loadingArea = document.getElementById('loadingArea');
+    const resultadoArea = document.getElementById('resultadoArea');
+    const erroArea = document.getElementById('erroArea');
+    
+    // Esconde áreas anteriores
+    resultadoArea.classList.add('hidden');
+    erroArea.classList.add('hidden');
+    
+    // Mostra loading
+    loadingArea.classList.remove('hidden');
+    btnGerar.disabled = true;
+    
+    try {
+        // Coleta dados
+        const dados = {
+            id: document.getElementById('devocionalId').value,
+            tema: document.getElementById('tema').value,
+            ref: document.getElementById('ref').value,
+            versiculo: document.getElementById('versiculo').value,
+            mensagem: document.getElementById('mensagem').value,
+            aplicacao: document.getElementById('aplicacao').value,
+            oracao: document.getElementById('oracao').value,
+            frase: document.getElementById('frase').value,
+            manha: document.getElementById('manha').value,
+            tarde: document.getElementById('tarde').value,
+            noite: document.getElementById('noite').value
+        };
+        
+        // Envia para o servidor
+        const response = await fetch('/gerar', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(dados)
+        });
+        
+        const resultado = await response.json();
+        
+        if (resultado.sucesso) {
+            // Configura downloads
+            document.getElementById('downloadPdf').href = '/baixar/' + resultado.pdf;
+            
+            // Lista de imagens
+            const imagensList = document.getElementById('imagensList');
+            imagensList.innerHTML = '';
+            resultado.imagens.forEach(img => {
+                const link = document.createElement('a');
+                link.href = '/baixar_imagem/' + img;
+                link.className = 'btn btn-small';
+                link.download = true;
+                link.textContent = '🖼️ ' + img.split('_').pop().replace('.jpg', '');
+                imagensList.appendChild(link);
+            });
+            
+            resultadoArea.classList.remove('hidden');
+            
+            // Limpa ID para forçar novo registro na próxima
+            document.getElementById('devocionalId').value = '';
+        } else {
+            throw new Error(resultado.erro);
+        }
+        
+    } catch (erro) {
+        document.getElementById('erroTexto').textContent = erro.message;
+        erroArea.classList.remove('hidden');
+    } finally {
+        loadingArea.classList.add('hidden');
+        btnGerar.disabled = false;
+    }
+});
+
+// Carregar devocional para edição
+async function carregarDevocional(id) {
+    try {
+        const response = await fetch('/carregar/' + id);
+        const dados = await response.json();
+        
+        if (dados.id) {
+            document.getElementById('devocionalId').value = dados.id;
+            document.getElementById('tema').value = dados.tema || '';
+            document.getElementById('ref').value = dados.ref || '';
+            document.getElementById('versiculo').value = dados.versiculo || '';
+            document.getElementById('mensagem').value = dados.mensagem || '';
+            document.getElementById('aplicacao').value = dados.aplicacao || '';
+            document.getElementById('oracao').value = dados.oracao || '';
+            document.getElementById('frase').value = dados.frase || '';
+            document.getElementById('manha').value = dados.manha || '';
+            document.getElementById('tarde').value = dados.tarde || '';
+            document.getElementById('noite').value = dados.noite || '';
+            
+            // Atualiza contador
+            document.getElementById('mensagemCount').textContent = 
+                (dados.mensagem || '').length + ' caracteres';
+            
+            // Rola para o topo
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    } catch (erro) {
+        alert('Erro ao carregar: ' + erro.message);
+    }
+}
+
+// Excluir devocional
+async function excluirDevocional(id) {
+    if (!confirm('Tem certeza que deseja excluir este devocional?')) return;
+    
+    try {
+        const response = await fetch('/excluir/' + id, { method: 'DELETE' });
+        const resultado = await response.json();
+        
+        if (resultado.sucesso) {
+            // Remove do DOM
+            const card = document.querySelector(`[data-id="${id}"]`);
+            if (card) card.remove();
+            
+            // Se não houver mais cards, recarrega a página
+            if (document.querySelectorAll('.historico-card').length === 0) {
+                location.reload();
+            }
+        } else {
+            throw new Error(resultado.erro);
+        }
+    } catch (erro) {
+        alert('Erro ao excluir: ' + erro.message);
+    }
+}
+
+// Limpar formulário
+function limparFormulario() {
+    document.getElementById('devocionalForm').reset();
+    document.getElementById('devocionalId').value = '';
+    document.getElementById('mensagemCount').textContent = '0 caracteres';
+    document.getElementById('resultadoArea').classList.add('hidden');
+    document.getElementById('erroArea').classList.add('hidden');
+}
+</script>
+{% endblock %}

@@ -1,0 +1,143 @@
+
+{% extends "base.html" %}
+
+{% block title %}Biblioteca de Devocionais{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>📚 Biblioteca de Devocionais</h1>
+        <p class="subtitle">{{ total }} devocional(is) disponível(is) para leitura</p>
+    </div>
+
+    {% if erro %}
+    <div class="error-message">
+        ❌ {{ erro }}
+    </div>
+    {% endif %}
+
+    <!-- Abas de Navegação -->
+    <div class="tabs">
+        <button class="tab-btn active" onclick="mostrarAba('calendario')">
+            📅 Calendário
+        </button>
+        <button class="tab-btn" onclick="mostrarAba('temas')">
+            🏷️ Por Tema
+        </button>
+        <button class="tab-btn" onclick="mostrarAba('lista')">
+            📋 Lista Completa
+        </button>
+    </div>
+
+    <!-- ABA 1: CALENDÁRIO -->
+    <div id="calendario" class="aba-conteudo active">
+        {% for mes in meses %}
+        <div class="mes-card">
+            <h3 class="mes-titulo">
+                {{ meses_nomes.get(mes[5:7], mes[5:7]) }} / {{ mes[:4] }}
+            </h3>
+            <div class="calendario-grid">
+                {% for dev in devocionais_por_mes[mes] %}
+                <a href="{{ url_for('ler_devocional', id=dev.id) }}" class="dia-card">
+                    <span class="dia-numero">{{ dev.data[8:10] }}</span>
+                    <span class="dia-tema" title="{{ dev.tema }}">
+                        {{ dev.tema[:25] }}{% if dev.tema|length > 25 %}...{% endif %}
+                    </span>
+                    {% if dev.tem_pdf %}
+                    <span class="dia-badge">📄</span>
+                    {% endif %}
+                </a>
+                {% endfor %}
+            </div>
+        </div>
+        {% else %}
+        <div class="empty-state">
+            <p>Nenhum devocional encontrado no calendário.</p>
+        </div>
+        {% endfor %}
+    </div>
+
+    <!-- ABA 2: POR TEMA -->
+    <div id="temas" class="aba-conteudo">
+        <div class="busca-box">
+            <input type="text" id="buscaTema" placeholder="🔍 Buscar por tema..." 
+                   onkeyup="filtrarTemas()">
+        </div>
+        
+        <div class="temas-grid" id="listaTemas">
+            {% for tema in temas %}
+            <a href="{{ url_for('ler_devocional', id=tema.id) }}" class="tema-card" data-tema="{{ tema.tema|lower }}">
+                <div class="tema-header">
+                    <h4>{{ tema.tema }}</h4>
+                    <span class="tema-data">{{ tema.data_br }}</span>
+                </div>
+                <p class="tema-ref">{{ tema.ref or 'Sem referência' }}</p>
+                {% if tema.tem_pdf %}
+                <span class="tema-badge">PDF disponível</span>
+                {% endif %}
+            </a>
+            {% else %}
+            <div class="empty-state">
+                <p>Nenhum tema encontrado.</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    <!-- ABA 3: LISTA COMPLETA -->
+    <div id="lista" class="aba-conteudo">
+        <div class="lista-simples">
+            {% for tema in temas %}
+            <a href="{{ url_for('ler_devocional', id=tema.id) }}" class="lista-item">
+                <span class="lista-data">{{ tema.data_br }}</span>
+                <span class="lista-titulo">{{ tema.tema }}</span>
+                <span class="lista-ref">{{ tema.ref or '' }}</span>
+                {% if tema.tem_pdf %}
+                <span class="lista-pdf">📄</span>
+                {% endif %}
+            </a>
+            {% else %}
+            <div class="empty-state">
+                <p>Nenhum devocional na lista.</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+function mostrarAba(abaId) {
+    // Esconde todas as abas
+    document.querySelectorAll('.aba-conteudo').forEach(aba => {
+        aba.classList.remove('active');
+    });
+    
+    // Remove active de todos os botões
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('active');
+    });
+    
+    // Mostra aba selecionada
+    document.getElementById(abaId).classList.add('active');
+    
+    // Ativa botão correspondente
+    event.target.classList.add('active');
+}
+
+function filtrarTemas() {
+    const termo = document.getElementById('buscaTema').value.toLowerCase();
+    const cards = document.querySelectorAll('.tema-card');
+    
+    cards.forEach(card => {
+        const tema = card.getAttribute('data-tema');
+        if (tema.includes(termo)) {
+            card.style.display = 'block';
+        } else {
+            card.style.display = 'none';
+        }
+    });
+}
+</script>
+{% endblock %}
